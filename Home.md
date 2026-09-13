@@ -53,6 +53,3 @@ Orden sugerido de lectura:
 8. [[Resultados-cobertura]] — cobertura JaCoCo combinada y por qué no llega (ni debe) al 100%.
 9. [[Reflexion]] — reflexión final del taller.
 10. [[Conclusiones]] — cierre.
-
-El detalle línea a línea de cada defecto (entrada, esperado/obtenido, evidencia de log) vive en
-[`defectos.md`](../defectos.md) en la raíz del repositorio, no en el Wiki.
