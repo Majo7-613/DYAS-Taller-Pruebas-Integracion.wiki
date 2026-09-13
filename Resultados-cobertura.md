@@ -22,7 +22,7 @@ produce dos reportes separados (`target/site/jacoco/index.html` y
 | `config` (`RegistryConfig`) | 100 % |
 | `domain.model` (`Person`, `Gender`, `RegisterResult`) | 96 % |
 | `delivery.rest` (`RegistryController`, `RegistryExceptionHandler`) | 89 % |
-| `domain.model.rq` (`PersonDTO`) | 100 % (tras eliminar un constructor sin usar, ver abajo) |
+| `domain.model.rq` (`PersonDTO`) | 100 % |
 | `infrastructure.persistence` (`RegistryRepository`, `RegistryRecord`) | 56 % |
 | `edu.unisabana.tyvs.registry` (`RegistryApplication`) | 37 % |
 
