@@ -1,0 +1,3 @@
+* La incorporación de @Valid mediante el enfoque de escribir primero la prueba fallida expuso dos defectos reales (una NullPointerException no manejada y la aceptación silenciosa de un dato inválido) que ninguna prueba previa había detectado por falta de un caso explícito.
+* Este proceso demostró que la cobertura de pruebas no consiste solo en alcanzar una cifra al final, sino en actuar como la herramienta que saca a la luz los defectos existentes en el código.
+* La revisión del reporte combinado reveló que el pom.xml original generaba dos reportes de JaCoCo separados que por diseño no alcanzaban el 80 % global exigido, requiriendo la fusión explícita de ambos archivos de ejecución.
